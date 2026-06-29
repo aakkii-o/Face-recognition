@@ -1,0 +1,25 @@
+# API
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# Face detection (MTCNN)
+facenet-pytorch==2.5.3
+torch>=2.0.0
+torchvision>=0.15.0
+
+# ArcFace embeddings
+insightface==0.7.3
+onnxruntime==1.18.0
+opencv-python-headless==4.9.0.80
+Pillow==10.3.0
+numpy==1.26.4
+
+# pgvector + PostgreSQL
+asyncpg==0.29.0
+sqlalchemy==2.0.30
+pgvector==0.2.5
+
+# Config & utils
+pydantic-settings==2.2.1
+loguru==0.7.2
